@@ -1,5 +1,12 @@
 Privacy Policy
 
+通用商业化应用文档：
+
+- `JJkingDevprivacydoc.html`：通用隐私政策，覆盖广告、应用内购买、分析、崩溃诊断、第三方服务、数据删除和未成年人说明。
+- `JJkingDevterms.html`：通用用户协议，覆盖应用许可、内购/订阅、广告、用户内容、第三方服务、知识产权、免责声明和条款变更。
+
+发布到 Google Play 前，请根据具体应用实际集成的 SDK、权限、账号、数据处理和联系方式核对并修改文档。通用页面适合作为基础模板，不应替代针对单个应用的事实核对或法律意见。
+
 Welcome to our product. Glance (including the services provided by App and other products, hereinafter referred to as "Products and Services") is developed and operated by jjking Minimalist Software Studio (hereinafter referred to as "we", "us", or "our"). Ensuring the security and privacy protection of user data is our top priority. This Privacy Policy sets forth the data collected and the methods of processing such data when you access and use our Products and Services. Please carefully read and confirm that you fully understand all the rules and key points of this Privacy Policy before continuing to use our products. Once you choose to use our products, you are deemed to have agreed to all the contents of this Privacy Policy and agreed that we collect and use your relevant information in accordance with it. If you do not agree to this agreement or any of its terms, you should stop using our Products and Services.
 
 This Privacy Policy helps you understand the following contents:
