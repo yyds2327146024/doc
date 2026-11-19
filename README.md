@@ -1,3 +1,12 @@
+隐私权政策网址：
+https://yyds2327146024.github.io/doc/JJkingDevprivacydoc.html
+打开隐私权政策
+
+用户协议网址：
+https://yyds2327146024.github.io/doc/JJkingDevterms.html
+打开用户协议
+
+
 Privacy Policy
 
 通用商业化应用文档：
